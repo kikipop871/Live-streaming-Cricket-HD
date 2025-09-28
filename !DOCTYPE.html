@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Video Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #111;
+      color: #fff;
+      text-align: center;
+    }
+    header {
+      background: #222;
+      padding: 15px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .video-container {
+      position: relative;
+      width: 100%;
+      max-width: 900px;
+      margin: 30px auto;
+      aspect-ratio: 16/9; /* keeps correct size */
+    }
+    .video-container iframe {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    🎥 My Video Website
+  </header>
+
+  <div class="video-container">
+    <iframe 
+      src="https://tv4wap.github.io/p3/?mpd=https%3A%2F%2Fev-fast-mpd.starzplayarabia.com%2Flive%2Feds%2FCricLifeMax%2FDASH%2FCricLifeMax.mpd&keyId=ad59b720bd4b44d063686212b99484b5&key=e1744990edf98acc729c0773a3766583" 
+      allowfullscreen 
+      allow="encrypted-media" 
+      sandbox="allow-scripts allow-same-origin">
+    </iframe>
+  </div>
+
+  <footer>
+    <p>© 2025 My Video Website</p>
+  </footer>
+</body>
+</html>
